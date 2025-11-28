@@ -1,0 +1,204 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Web Development Bootcamp",
+      "slug": "web-development-bootcamp",
+      "description": "Master HTML, CSS, and JavaScript to build real websites.",
+      "price": 149.99,
+      "instructor": "Emma Watson",
+      "isFeatured": true,
+      "image": "/courses/webdev.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Python for Beginners",
+      "slug": "python-for-beginners",
+      "description": "Start coding with Python — the easiest programming language.",
+      "price": 89.99,
+      "instructor": "Michael Scott",
+      "isFeatured": false,
+      "image": "/courses/python.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Data Structures & Algorithms",
+      "slug": "data-structures-algorithms",
+      "description": "Sharp your DSA skills and get ready for placements.",
+      "price": 129.99,
+      "instructor": "Robert Brown",
+      "isFeatured": false,
+      "image": "/courses/dsa.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Advanced React",
+      "slug": "advanced-react",
+      "description": "Understand hooks, context, performance optimization, and patterns.",
+      "price": 159.99,
+      "instructor": "Sara James",
+      "isFeatured": true,
+      "image": "/courses/react.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Next.js Zero to Hero",
+      "slug": "nextjs-zero-to-hero",
+      "description": "Master SSR, API routes, routing, caching, and deployments.",
+      "price": 149.99,
+      "instructor": "David Miller",
+      "isFeatured": true,
+      "image": "/courses/nextjs.jpg"
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Design Mastery",
+      "slug": "ui-ux-design-mastery",
+      "description": "Learn Figma, wireframing, and UX fundamentals.",
+      "price": 119.99,
+      "instructor": "Sophia Lee",
+      "isFeatured": true,
+      "image": "/courses/uiux.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Machine Learning Basics",
+      "slug": "machine-learning-basics",
+      "description": "Introduction to ML algorithms, training, and evaluation.",
+      "price": 169.99,
+      "instructor": "Andrew Lee",
+      "isFeatured": false,
+      "image": "/courses/ml.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Digital Marketing Essentials",
+      "slug": "digital-marketing-essentials",
+      "description": "Learn SEO, ads, social media marketing, and branding.",
+      "price": 109.99,
+      "instructor": "Alicia Gomez",
+      "isFeatured": false,
+      "image": "/courses/marketing.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Photography Masterclass",
+      "slug": "photography-masterclass",
+      "description": "Learn DSLR settings, lighting, and editing.",
+      "price": 99.99,
+      "instructor": "Chris Walker",
+      "isFeatured": false,
+      "image": "/courses/photo.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Video Editing with Premiere Pro",
+      "slug": "video-editing-premiere",
+      "description": "Edit videos like a pro using Adobe Premiere.",
+      "price": 129.99,
+      "instructor": "Daniel Carter",
+      "isFeatured": false,
+      "image": "/courses/video.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Cybersecurity Basics",
+      "slug": "cybersecurity-basics",
+      "description": "Learn ethical hacking, security tools, and best practices.",
+      "price": 139.99,
+      "instructor": "Ethan Smith",
+      "isFeatured": false,
+      "image": "/courses/cyber.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Full Stack MERN Bootcamp",
+      "slug": "mern-bootcamp",
+      "description": "Master MongoDB, Express, React, and Node complete stack.",
+      "price": 179.99,
+      "instructor": "James Parker",
+      "isFeatured": true,
+      "image": "/courses/mern.jpg"
+    },
+    {
+      "id": 13,
+      "title": "SQL & Database Design",
+      "slug": "sql-database-design",
+      "description": "Learn queries, joins, normalization, and ER diagrams.",
+      "price": 99.99,
+      "instructor": "Olivia Moore",
+      "isFeatured": false,
+      "image": "/courses/sql.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Cloud Computing with AWS",
+      "slug": "cloud-computing-aws",
+      "description": "Learn EC2, S3, Lambda, IAM, and cloud architectures.",
+      "price": 189.99,
+      "instructor": "Kevin Lee",
+      "isFeatured": true,
+      "image": "/courses/aws.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Graphic Design with Photoshop",
+      "slug": "graphic-design-photoshop",
+      "description": "Learn layers, brushes, tools, and design principles.",
+      "price": 89.99,
+      "instructor": "Emily White",
+      "isFeatured": false,
+      "image": "/courses/photoshop.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Android App Development",
+      "slug": "android-app-development",
+      "description": "Build Android apps using Kotlin and Jetpack.",
+      "price": 149.99,
+      "instructor": "Aaron Black",
+      "isFeatured": false,
+      "image": "/courses/android.jpg"
+    },
+    {
+      "id": 17,
+      "title": "iOS App Development",
+      "slug": "ios-app-development",
+      "description": "Learn Swift, SwiftUI, and build stunning iOS apps from scratch.",
+      "price": 159.99,
+      "instructor": "Isabella Clark",
+      "isFeatured": true,
+      "image": "/courses/ios.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Blockchain Fundamentals",
+      "slug": "blockchain-fundamentals",
+      "description": "Understand blockchain, crypto, smart contracts, and Web3.",
+      "price": 199.99,
+      "instructor": "Noah Adams",
+      "isFeatured": true,
+      "image": "/courses/blockchain.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 20,
+      "title": "English Speaking Course",
+      "slug": "english-speaking-course",
+      "description": "Improve speaking, grammar, and conversational skills.",
+      "price": 49.99,
+      "instructor": "Rachel Green",
+      "isFeatured": false,
+      "image": "/courses/english.jpg"
+    }
+  ]
+}
